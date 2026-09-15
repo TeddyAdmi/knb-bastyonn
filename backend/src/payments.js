@@ -1,0 +1,2 @@
+export function getConfig(){return{demoMode:String(process.env.DEMO_MODE||'true').toLowerCase()==='true',stake:Number(process.env.STAKE_PKOIN||1),commissionBps:Number(process.env.COMMISSION_BPS||500),waitHours:Number(process.env.WAIT_HOURS||24)}}
+export function paymentStatus(room){return{configured:false,verifiedPlayers:room.players.filter(p=>p.paid).length,note:'Real blockchain verification must be implemented before production.'}}
