@@ -1,1 +1,0 @@
-{"name":"knb-bastyon-vercel","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vercel dev","start":"vercel dev"},"dependencies":{"express":"^4.21.2"},"devDependencies":{"vercel":"^48.2.9"}}
